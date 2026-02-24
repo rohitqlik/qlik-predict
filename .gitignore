@@ -1,0 +1,17 @@
+# Packaged skill archives
+*.zip
+*.tar.gz
+*.vsix
+*.skill
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+*.swo
